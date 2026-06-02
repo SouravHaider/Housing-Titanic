@@ -1,6 +1,6 @@
 # Machine Learning: Housing Price Regression & Titanic Survival Classification
 
-Two supervised-learning problems built end to end with scikit-learn: predicting California house prices (regression) and Titanic passenger survival (classification). Originally a university coursework (COMP1816), reworked into a clean, reproducible portfolio project.
+Two supervised learning problems built end-to-end with scikit-learn: predicting California house prices (regression) and predicting Titanic passenger survival (classification). Originally a university coursework, reworked into a clean, reproducible portfolio project.
 
 ## Highlights
 
